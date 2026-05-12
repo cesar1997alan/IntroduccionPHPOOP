@@ -19,4 +19,8 @@ Este repositorio contiene la implementación de conceptos avanzados de PHP y la 
 3. Importar la base de datos de prueba incluida.
 
 ---
-Desarrollado por Cesar Alan Gonzalez Ruiz 
+** Desarrollado por 
+Cesar Alan Gonzalez Ruiz  
+LinkedIn: Cesar Alan Gonzalez Ruiz  (https://www.linkedin.com/in/cesar-alan-gonzalez-ruiz-35ab42372)  
+GitHub: https://github.com/cesar1997alan
+
